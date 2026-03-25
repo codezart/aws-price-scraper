@@ -144,6 +144,14 @@ _ALL_SERVICES: list[ServiceConfig] = [
         key_attrs=["group", "groupDescription"],
         filters=[],
     ),
+    ServiceConfig(
+        # Rows = charge type (Resource-Month, DIR-API-Calls, …)
+        # Columns = regions
+        service_code="AWSCloudMap",
+        sheet_name="CloudMap",
+        key_attrs=["type"],
+        filters=[("locationType", "AWS Region")],
+    ),
 ]
 
 # Index by service_code for fast lookup

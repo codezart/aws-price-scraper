@@ -1,7 +1,20 @@
+# Environment & credentials
 .env
 credentials/
+
+# Cache (re-fetched automatically)
 cache/
+
+# Output files
+*.xlsx
+*.csv
+
+# Editor lock files
+.~lock.*
+
+# Python
 .venv/
 __pycache__/
 *.pyc
+*.pyo
 .DS_Store
